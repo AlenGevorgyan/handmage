@@ -2,6 +2,8 @@
 
 A browser spellcasting sandbox you play with your bare hand and a webcam. Pinch, trace a shape, release, and watch the twilight valley react.
 
+**[▶ Play it in your browser](https://alengevorgyan.github.io/handmage/)**
+
 ## Spells
 
 | Key | Spell | What it does |
