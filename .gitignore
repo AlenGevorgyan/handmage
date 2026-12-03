@@ -1,0 +1,9 @@
+# source/reference footage, not part of the game
+*.mp4
+*.mov
+
+# local tooling
+.claude/
+__pycache__/
+.DS_Store
+Thumbs.db
